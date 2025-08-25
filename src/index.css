@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: Custom transitions */
+body {
+  scroll-behavior: smooth;
+}
