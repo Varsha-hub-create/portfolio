@@ -33,11 +33,11 @@ const App = () => {
         />
         <h1 className="mt-3 text-warning fw-bold">VARSHINI S</h1>
         <div className="d-flex flex-column align-items-center gap-1 mt-2 text-muted small animate__animated animate__fadeIn">
-          <p><AiFillMail /> varshinisakthivel18@gmail.com</p>
+          <p><AiFillMail /><a href="mailto:varshinisakthivel18@gmail.com" className="text-decoration-underline"></a> varshinisakthivel18@gmail.com</p>
           <p><AiFillPhone /> 6380997220</p>
           <p><AiFillLinkedin /> <a href="https://www.linkedin.com/in/varshini-s-/" className="text-decoration-underline">linkedin.com/in/varshinis</a></p>
           <p><FaGithub /> <a href="https://github.com/Varsha-hub-create" className="text-decoration-underline">github.com/Varsha-hub-create</a></p>
-          <p><AiFillHome /> Coimbatore, Tamil Nadu</p>
+          <p><AiFillHome /> Dharmapuri, Tamil Nadu</p>
         </div>
       </header>
 
@@ -55,15 +55,14 @@ const App = () => {
           <section className="animate__animated animate__fadeIn">
             <h2 className="text-warning fw-bold">Career Objective</h2>
             <p>
-              A passionate IT student with skills in Python, web development, and AI,
-              eager to apply technical expertise to innovative projects.
-              Enthusiastic about problem-solving and automation, with a strong foundation
-              in database management and IoT.
+              B.Tech graduate in Information Technology (CGPA 9.33/10) and fresher ready to learn fast and contribute across the stack, from feature builds 
+to bug fixes. Built and shipped three end-to-end projects — a JWT-secured event booking platform, a real-time weather app, and an NLP-driven 
+task assistant — and completed a 3-month full-stack internship at One to Infinity delivering front-end and back-end features into production.`133`
             </p>
 
             <h2 className="text-warning fw-bold mt-4">Education</h2>
             <ul className="list-group list-group-flush">
-              <li className="list-group-item">B.Tech IT, SNS College of Engineering – CGPA: 9.08/10 (2022–2026)</li>
+              <li className="list-group-item">B.Tech IT, SNS College of Engineering – CGPA: 9.33/10 (2022–2026)</li>
               <li className="list-group-item">Higher Secondary School, Avvaiyar Govt Girls HSS – 86% (2021–2022)</li>
               <li className="list-group-item">Secondary School, Avvaiyar Govt Girls HSS – 79.4% (2019–2020)</li>
             </ul>
